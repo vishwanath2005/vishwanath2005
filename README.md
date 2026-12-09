@@ -1,4 +1,4 @@
-<h1 align="center">
+1//<h1 align="center">
   Hey there <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28">  
   <br>I'm <strong>Anant</strong>
 </h1>
@@ -60,7 +60,7 @@ Comfortable with Linux environments and workflow automation through scripts.
 
 # 🤝 Connect With Me  
 <p align="left">
-<a href="https://www.linkedin.com/in/vishwanath04/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="https://www.linkedin.com/in/anant2004/"target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
 <a href="mailto:thakurvishwanathsingh04@gmail.com" target="_blank"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 </p>
 
@@ -68,3 +68,5 @@ Comfortable with Linux environments and workflow automation through scripts.
 
 # ⭐ Final Thought  
 > “Consistency builds mastery. Curiosity builds innovation.”
+
+ 
